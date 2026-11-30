@@ -1,0 +1,18 @@
+# Environnements virtuels Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires
+*.log
+
+# Configuration locale
+.vscode/
